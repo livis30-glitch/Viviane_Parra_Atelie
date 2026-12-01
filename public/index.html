@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viviane Parra Ateliê de Costura</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="menu">
+  <a class="selo" href="#dashboard" aria-label="Viviane Parra Ateliê de Costura">
+    <svg viewBox="0 0 200 200" role="img">
+      <circle cx="100" cy="100" r="98" fill="#162850"/>
+      <circle cx="100" cy="100" r="90" fill="none" stroke="#D2AE3E" stroke-width="1.6" stroke-dasharray="6 4.5"/>
+      <circle cx="100" cy="100" r="78" fill="none" stroke="#D2AE3E" stroke-width=".6"/>
+      <text x="100" y="94" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="46" fill="#fff">VP</text>
+      <line x1="50" y1="110" x2="98" y2="110" stroke="#D2AE3E" stroke-width="1.4" stroke-dasharray="5 4"/>
+      <line x1="104" y1="110" x2="150" y2="110" stroke="#D2AE3E" stroke-width="3" stroke-linecap="round"/>
+      <text x="100" y="138" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-style="italic" font-size="17" fill="#fff">Viviane Parra</text>
+      <line x1="78" y1="148" x2="122" y2="148" stroke="#D2AE3E" stroke-width=".8"/>
+      <text x="100" y="161" text-anchor="middle" font-family="Inter, sans-serif" font-size="6.6" letter-spacing="1.9" fill="#D2AE3E">ATELIÊ DE COSTURA</text>
+    </svg>
+  </a>
+  <nav id="nav">
+    <a href="#dashboard" data-rota="dashboard">Início</a>
+    <a href="#produtos" data-rota="produtos">Produtos</a>
+    <a href="#estoque" data-rota="estoque">Estoque</a>
+    <a href="#vendas" data-rota="vendas">Vendas</a>
+    <a href="#encomendas" data-rota="encomendas">Encomendas</a>
+    <a href="#caixa" data-rota="caixa">Caixa</a>
+    <a href="#conta" data-rota="conta">Conta</a>
+    <a href="#sair" data-rota="sair">Sair</a>
+  </nav>
+</header>
+<main id="app"></main>
+<div id="toasts"></div>
+<script src="/js/app.js"></script>
+</body>
+</html>
